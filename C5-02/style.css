@@ -1,0 +1,28 @@
+/* 5色に変化する背景色 */
+.bg-color {
+  background-color: #ff00ae;
+  animation: change-color 10s infinite;
+  height: 80vh;
+}
+@keyframes change-color {
+  0%, 100% { background-color: #ff9ff5; }
+  20% { background-color: #616161; }
+  40% { background-color: #a9f5ff; }
+  60% { background-color: #a3ffc6; }
+  80% { background-color: #ffdcf4; }
+}
+
+/* ランダムに変化する背景色 */
+.bg-random {
+  background-color: #ff00ae;
+  height: 80vh;
+  transition: background-color 3s; /* 色がふんわり変わる演出 */
+}
+
+/* 基本スタイル */
+h2 {
+  background-color: #000;
+  display: inline-block;
+  padding: 1rem;
+  color: #fff;
+}
